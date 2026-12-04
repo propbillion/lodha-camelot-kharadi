@@ -45,7 +45,7 @@
 </script>
 <style>
   .sr-only { position:absolute!important; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
-  .hero-builder { display:flex; flex-direction:column; align-items:center; gap:.5rem; margin:0 auto 1.2rem; text-align:center; }
+  .hero-builder { display:flex; flex-direction:column; align-items:center; gap:.5rem; margin:0 auto 1.2rem; text-align:center; padding:2rem 2.5rem 1.8rem; border-radius:20px; background:rgba(255,255,255,.06); backdrop-filter:blur(12px) saturate(1.2); -webkit-backdrop-filter:blur(12px) saturate(1.2); border:1px solid rgba(255,255,255,.1); box-shadow:0 8px 32px rgba(0,0,0,.18), inset 0 1px 0 rgba(255,255,255,.08); }
   .hb-brand { font-family:'Inter',system-ui,sans-serif; font-size:clamp(11px,1.4vw,13px); font-weight:700; letter-spacing:.34em; text-transform:uppercase; color:#FFFFFF; text-shadow:0 2px 10px rgba(0,0,0,.6); }
   .hb-brand strong { color:#C9A24A; }
   .hb-stars { display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:.05em .3em; line-height:1.02; padding:.15em 0; }
@@ -55,8 +55,8 @@
   .hb-with b { font-style:normal; font-weight:600; color:#EAD9B0; }
   .hero-inner-v2 h1.hero-locline { margin:.1rem auto 1rem !important; font-family:'Inter',system-ui,sans-serif !important; font-size:clamp(14px,1.8vw,17px) !important; line-height:1.4 !important; font-weight:700 !important; letter-spacing:.16em !important; text-transform:uppercase; color:#FFFFFF !important; text-shadow:0 2px 10px rgba(0,0,0,.9); }
   .hero-inner-v2 { position:relative; }
-  .hero-inner-v2::before { content:""; position:absolute; inset:-30px -24px; z-index:-1; pointer-events:none; background:radial-gradient(ellipse at 50% 32%, rgba(4,14,30,.72) 0%, rgba(4,14,30,.5) 45%, rgba(4,14,30,0) 78%); }
-  .hero-bg::after { background:linear-gradient(180deg, rgba(4,14,30,.55) 0%, rgba(4,14,30,.45) 40%, rgba(4,14,30,.7) 100%) !important; }
+  .hero-inner-v2::before { content:""; position:absolute; inset:-30px -24px; z-index:-1; pointer-events:none; background:radial-gradient(ellipse at 50% 32%, rgba(4,14,30,.45) 0%, rgba(4,14,30,.25) 45%, rgba(4,14,30,0) 78%); }
+  .hero-bg::after { background:linear-gradient(180deg, rgba(4,14,30,.35) 0%, rgba(4,14,30,.3) 40%, rgba(4,14,30,.55) 100%) !important; }
   .hb-full { font-family:'Inter',system-ui,sans-serif; font-size:clamp(14px,1.8vw,17px); font-weight:600; line-height:1.45; letter-spacing:.02em; color:#FFFFFF; text-shadow:0 2px 10px rgba(0,0,0,.95); margin-top:.15rem; }
   .hb-new { display:inline-flex; align-items:center; gap:.5em; margin-top:.2rem; padding:.42em 1.05em; border:1px solid rgba(201,162,74,.75); border-radius:999px; background:rgba(4,14,30,.7); backdrop-filter:blur(4px); font-family:'Inter',system-ui,sans-serif; font-size:clamp(11px,1.35vw,13px); font-weight:700; letter-spacing:.2em; text-transform:uppercase; color:#F3E2B8; }
   .hb-new-dot { width:7px; height:7px; border-radius:50%; background:#F2D89A; box-shadow:0 0 0 0 rgba(242,216,154,.7); animation:hbPulse 1.8s infinite; }
@@ -80,7 +80,7 @@
 <!-- ============================ HEADER ============================ -->
 <header class="header" id="top">
   <div class="header-row">
-    <a href="#top" class="logo logo-txt" aria-label="Lodha Camelot Kharadi - Home"><svg class="lodha-logo-svg" viewBox="0 0 120 28" width="120" height="28" aria-label="Lodha"><text x="0" y="22" font-family="'Source Serif 4',Georgia,serif" font-size="24" font-weight="700" letter-spacing="6" fill="#FFFFFF">LODHA</text></svg><span class="lt-sub" style="font-size:7.5px;font-weight:500;letter-spacing:.28em;opacity:.7;margin-top:2px;">LODHA'S PREFERRED PARTNER</span></a>
+    <a href="#top" class="logo logo-txt" aria-label="Lodha Camelot Kharadi - Home"><img src="assets/lodha-logo.png" alt="Lodha" class="lodha-logo-img" width="110" height="26" style="display:block;height:26px;width:auto;object-fit:contain;filter:brightness(0) invert(1);"><span class="lt-sub" style="font-size:6px;font-weight:400;letter-spacing:.22em;opacity:.35;margin-top:1px;color:#999;">Lodha's Preferred Partner</span></a>
     <a href="https://wa.me/918055709079?text=I%20want%20to%20book%20a%20site%20visit%20at%20Lodha%20Camelot%20Kharadi." target="_blank" rel="noopener" class="header-cta">
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
